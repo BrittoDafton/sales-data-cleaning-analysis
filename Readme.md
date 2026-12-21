@@ -56,6 +56,41 @@ The data is sample data, created for practice. It was built to contain the kinds
     What I would do next
     • Train a machine learning model to predict profit from product, units, discount and region.
     • Wrap the cleaning steps in reusable functions so I can apply them to any new dataset.
+
+## Part 2: Predicting profit with machine learning
+
+After cleaning and analysing the data, I trained models to predict Total Profit from four features: Units Sold, Unit Price, Discount and Unit Cost.
+
+### What I did
+
+- Split the data into 80% training and 20% testing, so the model was judged on orders it had never seen.
+- Trained a Linear Regression model as a baseline.
+- Trained a Random Forest model to compare.
+
+### Results
+
+| Model | Average error (MAE) | R2 score |
+| Linear Regression | about 15,200 | 0.61 |
+| Random Forest | about 4,900 | 0.91 |
+
+The Random Forest did much better. Profit comes from multiplying units, price and discount, and a straight-line model cannot capture that kind of pattern well.
+
+### What matters most
+
+Feature importance showed Units Sold as the biggest driver (about 40%), then Unit Price, Unit Cost and Discount.
+
+### Important note
+
+This is sample data, and profit in it comes directly from a formula. So the high score is partly expected. In a real business, a plain formula would give the exact answer. Machine learning is more useful where no formula exists, such as predicting demand.
+
+### The app
+
+I wrapped the Random Forest in a small Streamlit app. You enter units, price, cost and discount, and it predicts the profit. The predictions are estimates based on patterns in past orders, so they are close to the formula result but not exact.
+
+To run it:
+
+1. `pip install streamlit pandas scikit-learn openpyxl`
+2. `streamlit run app.py`
     
     # About me
     I’m Britto, a BCA graduate building skills in Python and machine learning. I’m looking for a junior Python developer or data role in Bangalore, Hyderabad or Pune.
