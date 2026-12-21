@@ -91,6 +91,9 @@ To run it:
 
 1. `pip install streamlit pandas scikit-learn openpyxl`
 2. `streamlit run app.py`
+
+<img width="1917" height="908" alt="Screenshot 2026-12-21 135834" src="https://github.com/user-attachments/assets/a98e779b-480f-4f61-b5d2-9970a58fdb4d" />
+
     
     # About me
     I’m Britto, a BCA graduate building skills in Python and machine learning. I’m looking for a junior Python developer or data role in Bangalore, Hyderabad or Pune.
